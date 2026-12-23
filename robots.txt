@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chloehamdan.github.io/sitemap.xml
